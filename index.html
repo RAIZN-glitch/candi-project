@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eksplorasi Candi Nusantara</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Ensiklopedia Candi Nusantara</h1>
+        <p>Temukan sejarah dan keindahan candi-candi di Indonesia</p>
+    </header>
+
+    <div class="container">
+        <!-- Kartu Candi 1 -->
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/8/8c/Borobudur-Nothwest-view.jpg" alt="Candi Borobudur">
+            <div class="card-info">
+                <h3>Candi Borobudur</h3>
+                <p>Candi Buddha terbesar di dunia yang terletak di Magelang, Jawa Tengah. Dibangun pada masa Dinasti Syailendra.</p>
+            </div>
+        </div>
+
+        <!-- Kartu Candi 2 -->
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/1/10/Prambanan_Temple_Yogyakarta_Indonesia.jpg" alt="Candi Prambanan">
+            <div class="card-info">
+                <h3>Candi Prambanan</h3>
+                <p>Kompleks candi Hindu terbesar di Indonesia yang dipersembahkan untuk Trimurti. Terletak di perbatasan Yogyakarta dan Jawa Tengah.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- AI Agent Widget -->
+    <div id="ai-widget">
+        <div class="ai-header" onclick="toggleChat()">
+            ✦ AI Pemandu Candi ✦
+        </div>
+        <div class="ai-body" id="chat-box" style="display: none;">
+            <div class="message bot">Halo! Saya AI Pemandu. Ada yang ingin kamu tanyakan tentang candi-candi di sini?</div>
+        </div>
+        <div class="ai-input" id="chat-input" style="display: none;">
+            <input type="text" id="user-input" placeholder="Tanya sesuatu...">
+            <button onclick="sendMessage()">Kirim</button>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
