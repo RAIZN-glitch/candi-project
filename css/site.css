@@ -788,3 +788,10 @@ html.theme-anim *::after {
 }
 
 .visit > :nth-child(even) { --d: 90ms; }
+
+/* Halaman kuis */
+.quiz { padding-block: var(--space-5) 0; }
+.quiz__list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-2); }
+.quiz__card { display: grid; grid-template-rows: auto auto 1fr auto; justify-items: start; gap: var(--space-2); }
+.quiz__card h2 { font-size: var(--step-2); letter-spacing: -0.04em; }
+@media (max-width: 900px) { .quiz__list { grid-template-columns: minmax(0, 1fr); } }
